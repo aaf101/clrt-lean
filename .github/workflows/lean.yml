@@ -39,6 +39,12 @@ jobs:
       - name: Check applications at boundary cases
         run: lake env lean -DwarningAsError=true Checks/BoundaryCases.lean
 
+      - name: Check the submission article and supplement together
+        run: lake env lean -DwarningAsError=true Checks/Submission.lean
+
+      - name: Check alternative derivations used in the papers
+        run: lake env lean -DwarningAsError=true Checks/ProofRoutes.lean
+
       - name: Replay CLRT modules through the Lean kernel
         env:
           LEAN_NUM_THREADS: "2"

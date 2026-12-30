@@ -1,6 +1,8 @@
 # Why the number of instruments matters
 
-[Theorem index](theorem-index.md) · [Verification guide](verification.md) · [Repository](../README.md)
+[Working paper](theorem-index.md) · [Submission](submission-index.md) · [Verification guide](verification.md) · [Repository](../README.md)
+
+The numbering here follows the working paper. The [submission index](submission-index.md) gives the article and supplemental appendix numbers.
 
 Suppose a researcher tests a coefficient in a Gaussian instrumental variables model. The first stage can be arbitrarily weak. Is there one test that preserves the CLRT's rejection probability at every null and increases power at every identified alternative? The requirement that **one rule work everywhere** is central. A collection of different tests, each tailored to one alternative, would leave the question open.
 

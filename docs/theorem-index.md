@@ -1,8 +1,8 @@
-# From the paper to Lean
+# Working paper results in Lean
 
-[Overview](mathematical-overview.md) · [Verification guide](verification.md) · [Repository](../README.md)
+[Submission](submission-index.md) · [Proofs by label](proof-map.md) · [Overview](mathematical-overview.md) · [Verification guide](verification.md) · [Repository](../README.md)
 
-The paper has four theorems, three propositions, five corollaries and six lemmas. Each link below opens the corresponding declaration. All names are relative to `CLRT`. For example, run `#check CLRT.Raw.theorem_one` after `import CLRT`.
+The [working paper release](https://github.com/aaf101/clrt-lean/tree/v0.1.0) has four theorems, three propositions, five corollaries and six lemmas. Each link below opens the corresponding declaration. All names are relative to `CLRT`. For example, run `#check CLRT.Raw.theorem_one` after `import CLRT`.
 
 The classification uses $k=n+1$ to cover every positive instrument count. The improvement and rate results use $k=n+2$ to cover every count of at least two. See [admissibility](../CLRT/Decision.lean#L54), [the CLRT](../CLRT/Statistic.lean#L52), [the improvement conditions](../CLRT/Reduction.lean#L39) and [the rate definitions](../CLRT/RateClasses.lean#L80) for the objects in the statements.
 

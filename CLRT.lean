@@ -1005,6 +1005,12 @@ public import CLRT.SphereMarginalLimit
 public import CLRT.SphereODE
 public import CLRT.SphericalSeries
 public import CLRT.Statistic
+public import CLRT.Submission.AdditionalResults
+public import CLRT.Submission.Main
+public import CLRT.Submission.Margins
+public import CLRT.Submission.Supplement
+public import CLRT.Submission.Uniform
+public import CLRT.Submission.Vanishing
 public import CLRT.Swap
 public import CLRT.SwapAbsorb
 public import CLRT.SwapBounds
