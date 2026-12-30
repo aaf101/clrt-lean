@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+title: "clrt-lean: A Lean formalization of inadmissibility of the conditional likelihood ratio test in Gaussian instrumental variables models"
+message: >-
+  If you use these proofs in your research, please cite this software
+  and the accompanying paper by Andrés Aradillas Fernández.
+authors:
+  - family-names: "Aradillas Fernández"
+    given-names: "Andrés"
+version: "0.1.0"
+date-released: 2026-12-30
+repository-code: "https://github.com/aaf101/clrt-lean"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - econometrics
+  - instrumental variables
+  - admissibility
+  - formal verification
+references:
+  - type: unpublished
+    title: "Inadmissibility of the Conditional Likelihood Ratio Test in Gaussian Instrumental Variables Models"
+    authors:
+      - family-names: "Aradillas Fernández"
+        given-names: "Andrés"
+    year: 2026
+    notes: "Working paper"

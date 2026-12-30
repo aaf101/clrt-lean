@@ -1,0 +1,48 @@
+name: Lean verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - name: Check out the source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install the pinned toolchain and fetch mathlib
+        uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
+        with:
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-github-cache: "false"
+          use-mathlib-cache: "true"
+
+      - name: Build with warnings as errors and audit declaration dependencies
+        run: python3 audit.py
+
+      - name: Check applications at boundary cases
+        run: lake env lean -DwarningAsError=true Checks/BoundaryCases.lean
+
+      - name: Replay CLRT modules through the Lean kernel
+        env:
+          LEAN_NUM_THREADS: "2"
+        run: lake env leanchecker --verbose CLRT
+
+      - name: Check that verification left the tracked files unchanged
+        run: git diff --exit-code HEAD --
